@@ -57,4 +57,11 @@ In this folder you will find the following example simulations
     - granular assembly 
     - no fluid
 
-
+7. YADE pile fed from below
+    - 2D or 3D
+    - spherical particles
+    - polydisperse
+    - with or without cohesion
+    - fixed particles as a boundary
+    - no fluid
+    - data analysis in Python
